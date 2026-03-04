@@ -2,10 +2,14 @@ Welcome to the Java_Basics wiki!
 package Notes.Collection;
 import java.util.*;
 public class Session1st {
-	/*
+	
+/*
 	 * ============================================================
+
 	 *        INTRODUCTION TO JAVA COLLECTION FRAMEWORK
+
 	 *        (java.util package)
+
 	 * ============================================================
 	 *
 	 *
